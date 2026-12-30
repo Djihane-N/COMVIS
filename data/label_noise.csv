@@ -1,0 +1,8 @@
+split,image,probleme,detail,decision
+train,IP010000822,image_double,copie de IP010000451,supprime
+train,IP087001206,image_double,copie de IP087001041,supprime
+train,IP010000382,faux_doublon,different de IP010000358,garde
+train,IP063000089,quasi_doublon,autre prise que IP063000087,garde
+train,IP023000531,classe_douteuse,2 chenilles dans 1 boite,garde
+train,IP027000189,boites_manquantes,pucerons non annotes,garde
+train,IP010000546,classe_douteuse,espece a verifier,garde
